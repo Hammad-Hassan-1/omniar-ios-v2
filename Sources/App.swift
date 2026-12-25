@@ -24,7 +24,7 @@ struct Food {
 
 @main
 struct OmniARApp: App {
-    var body: some Scene { WindowGroup { ContentView() } }
+    var body: some SwiftUI.Scene { WindowGroup { ContentView() } }
 }
 
 struct ContentView: View {
